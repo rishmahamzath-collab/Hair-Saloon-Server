@@ -1,0 +1,53 @@
+{
+  "services": [],
+  "treatments": [],
+  "contactMessages": [
+    {
+      "firstName": "Rishma",
+      "lastName": "hamzath",
+      "email": "rishmahamzath@gmail.com",
+      "subject": "availability",
+      "message": "available today?",
+      "createdAt": "2026-12-17T13:08:08.865Z",
+      "id": "m4Ayw2WxxP0"
+    }
+  ],
+  "bookings": [
+    {
+      "service": "Women's Cut & Style",
+      "stylist": "Élise Riveaux",
+      "date": "2026-12-20",
+      "time": "11:00 AM",
+      "clientName": "Camilia",
+      "clientEmail": "camiia@gmail.com",
+      "status": "Pending",
+      "createdAt": "2026-12-17T13:07:16.029Z",
+      "id": "iXJ_VVZT98c"
+    },
+    {
+      "service": "Men's Cut",
+      "stylist": "Élise Riveaux",
+      "date": "2026-12-20",
+      "time": "11:00 AM",
+      "clientName": "Camilia",
+      "clientEmail": "camiia@gmail.com",
+      "status": "Pending",
+      "createdAt": "2026-12-17T13:08:46.825Z",
+      "id": "yHsiXsuuO4s"
+    }
+  ],
+  "loginRequests": [
+    {
+      "email": "rishmahamzath@gmail.com",
+      "createdAt": "2026-12-17T13:06:41.351Z",
+      "id": "1gRFP8MDqfw"
+    },
+    {
+      "email": "elizabeth@gmail.com",
+      "createdAt": "2026-12-17T13:09:57.037Z",
+      "id": "FBFNp5B5U38"
+    }
+  ],
+  "comments": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
